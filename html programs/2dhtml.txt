@@ -1,0 +1,13 @@
+html
+<!DOCTYPE html>
+<html>
+<head><title>Travel Frameset</title></head>
+<frameset rows="30%,40%,30%">
+  <frame src="image.html">
+  <frame src="info.html">
+  <frame src="links.html">
+  <noframes>
+    <body>Your browser does not support frames.</body>
+  </noframes>
+</frameset>
+</html>

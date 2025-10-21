@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Display Weekday using Switch Case</title>
+    <style>
+        body { font-family: Arial, sans-serif; padding: 20px; }
+        button { margin: 10px 0; }
+    </style>
+</head>
+<body>
+    <h2>Display Weekday using Switch Case</h2>
+    <button onclick="showWeekday()">Enter Day Number</button>
+    <h3 id="result"></h3>
+
+    <script>
+        function showWeekday() {
+            var dayNumber = parseInt(prompt("Enter day number (1 for Monday, 2 for Tuesday, ... 7 for Sunday):"));
+            var weekday;
+
+            switch(dayNumber) {
+                case 1:
+                    weekday = "Monday";
+                    break;
+                case 2:
+                    weekday = "Tuesday";
+                    break;
+                case 3:
+                    weekday = "Wednesday";
+                    break;
+                case 4:
+                    weekday = "Thursday";
+                    break;
+                case 5:
+                    weekday = "Friday";
+                    break;
+                case 6:
+                    weekday = "Saturday";
+                    break;
+                case 7:
+                    weekday = "Sunday";
+                    break;
+                default:
+                    weekday = "Invalid day number! Please enter a number between 1 and 7.";
+            }
+
+            document.getElementById('result').innerText = weekday;
+        }
+    </script>
+</body>
+</html>
